@@ -21,30 +21,29 @@ Titanic_Project/
 ---
 
 ## Key Steps
-1. **Data Loading & Inspection**
-   - Load CSV file using Pandas
-   - Check for missing values, data types, basic statistics
 
-2. **Data Cleaning & Preprocessing**
-   - Handle missing values
-   - Encode categorical features
-   - Normalize/scale numeric features (if needed)
+### Data Loading & Inspection
+- Load CSV file using Pandas
+- Check for missing values, data types, basic statistics
 
-3. **Exploratory Data Analysis**
-   - Statistical summaries
-   - Probability distributions
-   - Skewness and correlation checks
+### Data Cleaning & Preprocessing
+- Handle missing values
+- Encode categorical features
+- Normalize/scale numeric features (if needed)
 
-4. **Visualization**
-   - Histograms, boxplots, and countplots
-   - Heatmaps for correlation
-   - Insights through Seaborn and Matplotlib
+### Exploratory Data Analysis
+- Statistical summaries
+- Probability distributions
+- Skewness and correlation checks
 
-5. **Insights & Summary**
-   - Key factors affecting survival
-   - Observations on gender, age, class, and family relationships
+### Visualization
+- Histograms, boxplots, and countplots
+- Heatmaps for correlation
+- Insights through Seaborn and Matplotlib
 
-
+### Insights & Summary
+- Key factors affecting survival
+- Observations on gender, age, class, and family relationships
 ---
 
 ## How to Run
