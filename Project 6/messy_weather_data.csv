@@ -1,0 +1,501 @@
+Date,Location,Temperature (C),Humidity (%),Wind Speed (km/h),Condition,Pressure (hPa),Visibility (km),Precipitation (mm),UV Index,Air Quality Index,Notes
+01/01/2020,Mumbai,,74.0,4.0,Snow,1034.0,1.4,,11.0,366,Clear morning
+2020/01/02,Hyderabad,41,59.0,,Storm,976.0,2.0,,10.0,44,Cyclone impact
+03/01/2020,Mumbai,18,71.0,8.0,Cloudy,1006.0,4.8,,4.0,96,Data error
+04-01-2020,Hyderabad,4,35.0,16.0,Snow,980.0,5.5,165.0,3.0,143,
+2020-01-05,Chennai,32,82.0,8.0,Haze,955.0,0.7,,5.0,205,Cyclone impact
+06/01/2020,Mumbai,-3,49.0,10.0,Rainy,1040.0,8.1,133.3,5.0,283,Data error
+2020-01-07,Kolkata,10,38.0,14.0,Cloudy,989.0,,24.4,2.0,210,Light showers
+08-01-2020,Bangalore,28C,36.0,,Storm,1047.0,3.3,95.6,8.0,378,Clear morning
+2020/01/09,Delhi,8,82.0,23.0,Snow,961.0,9.2,101.2,11.0,294,Clear morning
+2020/01/10,Mumbai,12,38.0,5.0,Storm,1002.0,9.7,,10.0,86,
+11-01-2020,Chennai,,127.0,22.0,Storm,1020.0,2.3,,6.0,68,Data error
+12-01-2020,Kolkata,0,74.0,2.0,Haze,959.0,4.9,46.5,0.0,135,
+13/01/2020,Mumbai,13C,81.0,29.0,Storm,994.0,0.5,,6.0,118,
+2020-01-14,Delhi,42,42.0,,Haze,966.0,6.2,16.0,4.0,233,Light showers
+2020/01/15,Mumbai,25,78.0,16.0,Storm,975.0,6.3,155.3,4.0,287,Cyclone impact
+16-01-2020,Kolkata,29,81.0,4.0,Sunny,1034.0,2.9,,1.0,77,Cyclone impact
+17-01-2020,Delhi,13,,29.0,Rainy,1041.0,5.8,24.4,3.0,78,Heatwave warning
+2020/01/18,Bangalore,-8,127.0,27.0,Storm,1011.0,2.6,118.9,11.0,174,
+19/01/2020,Bangalore,11,20.0,11.0,Storm,995.0,2.0,187.3,5.0,314,Light showers
+20-01-2020,Bangalore,42,53.0,,Cloudy,1013.0,6.7,,9.0,171,Heatwave warning
+2020-01-21,Mumbai,-9,67.0,17.0,Snow,951.0,3.6,175.2,10.0,374,
+2020-01-22,Delhi,13,20.0,13.0,Haze,1003.0,6.1,55.6,6.0,351,
+2020-01-23,Bangalore,33,35.0,20.0,Cloudy,1014.0,4.6,170.3,10.0,318,Light showers
+24/01/2020,Mumbai,19,80.0,23.0,Storm,1000.0,9.9,0.1,4.0,388,Heatwave warning
+2020/01/25,Chennai,27,83.0,,Storm,1002.0,1.9,3.5,8.0,352,Light showers
+26-01-2020,Hyderabad,-9,82.0,10.0,Snow,985.0,4.9,120.5,2.0,396,Light showers
+27-01-2020,Hyderabad,10C,88.0,8.0,Storm,975.0,7.0,73.0,0.0,51,Heatwave warning
+28/01/2020,Mumbai,,41.0,1.0,Haze,978.0,4.3,77.3,3.0,363,
+29-01-2020,Chennai,1,86.0,11.0,Cloudy,970.0,9.8,112.9,,118,Cyclone impact
+2020-01-30,Delhi,11,95.0,2.0,Storm,960.0,,,8.0,60,Data error
+31/01/2020,Hyderabad,33,45.0,2.0,Snow,989.0,7.4,,3.0,259,Clear morning
+01/02/2020,Delhi,14,85.0,0.0,Rainy,960.0,6.7,38.4,1.0,350,Heatwave warning
+2020-02-02,Delhi,38C,70.0,7.0,Sunny,985.0,7.7,42.4,9.0,392,Clear morning
+03-02-2020,Bangalore,16,76.0,21.0,Snow,1008.0,9.6,96.9,4.0,30,Cyclone impact
+2020/02/04,Mumbai,31C,48.0,27.0,Cloudy,988.0,,150.9,2.0,309,Data error
+2020/02/05,Delhi,17,147.0,28.0,Storm,1048.0,9.1,,11.0,148,
+06/02/2020,Chennai,5,88.0,7.0,Cloudy,1003.0,7.4,123.9,8.0,368,Clear morning
+2020/02/07,Hyderabad,4,,,Sunny,1047.0,7.6,,3.0,333,Light showers
+08-02-2020,Bangalore,36,81.0,10.0,Snow,1004.0,,59.5,5.0,394,Data error
+09-02-2020,Mumbai,,88.0,8.0,Rainy,973.0,1.9,86.1,1.0,101,Cyclone impact
+10-02-2020,Hyderabad,33C,95.0,4.0,Cloudy,971.0,1.5,34.1,5.0,289,Data error
+2020-02-11,Delhi,44,35.0,13.0,Storm,1018.0,5.9,14.9,2.0,134,Cyclone impact
+12/02/2020,Chennai,41,67.0,,Sunny,1005.0,0.7,,11.0,120,Light showers
+13/02/2020,Bangalore,-8C,58.0,27.0,Snow,982.0,5.1,156.5,11.0,363,Cyclone impact
+2020/02/14,Delhi,26,52.0,29.0,Snow,985.0,2.5,53.1,8.0,148,Light showers
+2020-02-15,Hyderabad,40,,2.0,Cloudy,969.0,3.8,35.6,10.0,282,Light showers
+16-02-2020,Bangalore,-4,29.0,20.0,Haze,1032.0,7.9,,1.0,108,Data error
+2020-02-17,Delhi,10,88.0,4.0,Storm,1048.0,,138.3,11.0,261,Clear morning
+2020/02/18,Bangalore,-2,53.0,4.0,Haze,1030.0,9.4,123.6,11.0,347,Cyclone impact
+2020/02/19,Hyderabad,28,71.0,18.0,Rainy,1011.0,1.2,126.6,8.0,113,
+2020-02-20,Kolkata,7,29.0,26.0,Storm,1047.0,5.6,45.8,4.0,223,Light showers
+2020/02/21,Chennai,-7,38.0,13.0,Haze,1022.0,,46.5,7.0,258,Heatwave warning
+22/02/2020,Bangalore,14,77.0,25.0,Rainy,975.0,8.9,44.2,1.0,161,Clear morning
+23-02-2020,Bangalore,3,20.0,29.0,Rainy,1015.0,1.3,34.8,5.0,259,Cyclone impact
+24/02/2020,Bangalore,39,88.0,3.0,Sunny,1022.0,8.3,131.1,2.0,284,Heatwave warning
+2020/02/25,Hyderabad,-2C,23.0,24.0,Haze,1022.0,3.9,169.6,11.0,174,Heatwave warning
+26/02/2020,Kolkata,15C,85.0,12.0,Storm,989.0,3.6,144.9,11.0,350,
+27-02-2020,Chennai,42,43.0,9.0,Cloudy,966.0,9.8,,9.0,17,Cyclone impact
+28-02-2020,Delhi,-9,99.0,24.0,Haze,950.0,2.4,158.4,4.0,293,Data error
+2020/02/29,Kolkata,9,21.0,17.0,Sunny,1038.0,7.1,,11.0,14,Data error
+2020/03/01,Mumbai,,51.0,7.0,Cloudy,1010.0,8.3,81.0,7.0,154,Light showers
+02/03/2020,Bangalore,36C,43.0,7.0,Haze,,0.9,130.8,9.0,110,Light showers
+03-03-2020,Chennai,-4,81.0,6.0,Haze,992.0,6.9,70.8,0.0,173,Light showers
+04-03-2020,Mumbai,33,69.0,7.0,Rainy,991.0,9.5,105.1,4.0,383,
+05-03-2020,Hyderabad,-3C,54.0,13.0,Snow,974.0,1.7,96.3,2.0,156,Cyclone impact
+06-03-2020,Delhi,36,,18.0,Rainy,988.0,9.0,35.4,3.0,73,Heatwave warning
+07/03/2020,Mumbai,24C,52.0,28.0,Snow,984.0,6.2,77.4,1.0,100,Cyclone impact
+2020/03/08,Hyderabad,3,80.0,5.0,Cloudy,952.0,6.4,192.8,8.0,126,
+09-03-2020,Hyderabad,6C,70.0,0.0,Snow,993.0,6.3,49.7,,363,Light showers
+10-03-2020,Hyderabad,,62.0,22.0,Haze,1000.0,3.3,26.8,2.0,276,Cyclone impact
+11-03-2020,Kolkata,39,,14.0,Sunny,1043.0,9.4,83.7,1.0,319,Cyclone impact
+12/03/2020,Bangalore,29,,,Storm,1047.0,,158.1,9.0,182,Light showers
+13/03/2020,Hyderabad,-7,84.0,0.0,Snow,961.0,9.5,116.4,10.0,56,Data error
+14/03/2020,Hyderabad,,52.0,24.0,Cloudy,968.0,6.4,136.2,8.0,149,
+15/03/2020,Chennai,-5,59.0,16.0,Cloudy,993.0,7.9,37.9,6.0,255,Clear morning
+16-03-2020,Hyderabad,43,93.0,0.0,Storm,1008.0,6.3,123.8,5.0,1158,Cyclone impact
+17/03/2020,Delhi,31,62.0,14.0,Haze,998.0,5.1,64.7,0.0,255,Clear morning
+18-03-2020,Chennai,-7,63.0,22.0,Cloudy,1010.0,6.8,166.9,4.0,14,Cyclone impact
+19/03/2020,Hyderabad,43,48.0,1.0,Storm,966.0,5.8,125.9,11.0,193,Data error
+2020-03-20,Delhi,18,32.0,13.0,Snow,1023.0,6.2,39.8,10.0,29,Heatwave warning
+2020/03/21,Mumbai,7,31.0,20.0,Haze,1006.0,7.9,12.9,10.0,55,Data error
+22/03/2020,Kolkata,15,65.0,,Haze,1004.0,5.1,8.5,2.0,21,Heatwave warning
+2020-03-23,Kolkata,33C,21.0,7.0,Rainy,996.0,0.9,74.3,0.0,79,Clear morning
+2020/03/24,Kolkata,23,54.0,7.0,Storm,,2.1,53.2,3.0,26,Heatwave warning
+25/03/2020,Mumbai,-1,27.0,18.0,Storm,,4.7,129.2,1.0,380,
+2020/03/26,Delhi,25,45.0,6.0,Storm,961.0,7.4,99.9,1.0,156,Light showers
+27-03-2020,Mumbai,3,93.0,18.0,Cloudy,1011.0,6.1,53.2,2.0,163,
+28/03/2020,Chennai,20,53.0,5.0,Sunny,1029.0,6.7,29.8,7.0,313,
+29-03-2020,Kolkata,37,26.0,5.0,Storm,1037.0,5.1,25.4,7.0,117,Cyclone impact
+2020/03/30,Chennai,4,87.0,2.0,Sunny,1032.0,6.3,172.9,11.0,245,Light showers
+31/03/2020,Bangalore,-3,77.0,6.0,Storm,957.0,3.6,,6.0,317,Light showers
+2020/04/01,Delhi,3,94.0,18.0,Rainy,1044.0,5.0,,5.0,361,
+02/04/2020,Delhi,12,48.0,,Cloudy,970.0,,48.7,8.0,79,Cyclone impact
+03/04/2020,Kolkata,29,105.0,7.0,Snow,1030.0,7.6,130.3,3.0,1192,Clear morning
+04/04/2020,Kolkata,10,90.0,9.0,Haze,1036.0,8.8,162.1,11.0,259,Light showers
+2020/04/05,Kolkata,5,55.0,19.0,Haze,1029.0,4.6,122.8,0.0,237,Heatwave warning
+2020-04-06,Hyderabad,34,79.0,14.0,Storm,1019.0,0.9,171.9,7.0,111,Data error
+07/04/2020,Hyderabad,7,92.0,14.0,Cloudy,1021.0,,,6.0,84,Heatwave warning
+08/04/2020,Chennai,36,43.0,28.0,Cloudy,974.0,2.0,78.5,6.0,225,Light showers
+09/04/2020,Hyderabad,42,133.0,0.0,Snow,1031.0,0.7,191.2,2.0,212,Light showers
+10-04-2020,Mumbai,13,118.0,19.0,Snow,1038.0,6.7,26.6,3.0,201,Light showers
+11/04/2020,Bangalore,,55.0,29.0,Storm,961.0,,20.4,,258,Clear morning
+2020/04/12,Bangalore,14,43.0,,Storm,964.0,3.7,131.7,9.0,251,Heatwave warning
+13-04-2020,Delhi,34,,6.0,Rainy,1008.0,5.7,188.6,8.0,188,
+2020/04/14,Chennai,30,81.0,26.0,Haze,975.0,5.2,161.8,5.0,228,
+2020-04-15,Chennai,18C,56.0,3.0,Snow,975.0,1.3,15.3,4.0,91,Data error
+2020-04-16,Hyderabad,,31.0,28.0,Haze,996.0,4.3,55.9,2.0,101,Data error
+2020-04-17,Delhi,34,124.0,5.0,Storm,981.0,2.6,,8.0,184,Heatwave warning
+2020/04/18,Chennai,-10,32.0,24.0,Haze,959.0,4.5,,4.0,248,Light showers
+2020-04-19,Kolkata,14,42.0,0.0,Rainy,965.0,2.4,,4.0,269,Light showers
+20/04/2020,Chennai,-4,49.0,28.0,Rainy,1020.0,,186.1,3.0,374,Heatwave warning
+2020-04-21,Chennai,-2,36.0,4.0,Storm,966.0,8.5,50.6,3.0,172,
+2020/04/22,Delhi,13,81.0,26.0,Rainy,972.0,2.2,156.2,11.0,57,Data error
+23-04-2020,Kolkata,-10,,22.0,Rainy,975.0,9.6,165.0,0.0,338,Data error
+24-04-2020,Hyderabad,33,78.0,0.0,Cloudy,1034.0,4.5,99.1,6.0,337,Clear morning
+25-04-2020,Hyderabad,-3,38.0,29.0,Snow,1035.0,8.5,77.3,8.0,125,Light showers
+26/04/2020,Chennai,13,68.0,3.0,Snow,956.0,6.5,90.0,2.0,1346,Cyclone impact
+2020/04/27,Delhi,,31.0,21.0,Storm,963.0,7.5,45.4,11.0,346,Light showers
+28/04/2020,Chennai,40,80.0,1.0,Sunny,1028.0,7.8,177.9,1.0,378,
+29-04-2020,Delhi,6,38.0,9.0,Cloudy,956.0,5.3,,2.0,234,Light showers
+30/04/2020,Chennai,-3,95.0,4.0,Storm,958.0,5.7,90.1,0.0,361,Clear morning
+2020/05/01,Kolkata,24,28.0,26.0,Haze,997.0,5.4,176.5,5.0,337,Cyclone impact
+02-05-2020,Bangalore,24,90.0,9.0,Sunny,1021.0,6.1,21.1,10.0,156,
+2020/05/03,Delhi,22C,47.0,0.0,Rainy,1008.0,0.8,197.7,10.0,72,Data error
+2020/05/04,Kolkata,-6,97.0,21.0,Cloudy,1036.0,4.3,88.7,6.0,1303,Data error
+2020/05/05,Hyderabad,31,71.0,5.0,Haze,,6.3,,10.0,332,Data error
+06/05/2020,Mumbai,28,35.0,12.0,Snow,1042.0,6.2,9.6,10.0,334,
+2020/05/07,Chennai,30,88.0,14.0,Rainy,1031.0,8.0,,1.0,22,Clear morning
+08/05/2020,Kolkata,17,31.0,3.0,Storm,1044.0,,7.6,,198,Light showers
+2020-05-09,Mumbai,-4,44.0,12.0,Sunny,,6.7,149.2,7.0,296,Clear morning
+2020/05/10,Hyderabad,-2,71.0,23.0,Sunny,1043.0,9.9,131.8,5.0,217,Cyclone impact
+11-05-2020,Bangalore,-3,72.0,19.0,Snow,988.0,3.2,160.4,3.0,123,Data error
+2020-05-12,Kolkata,1,,23.0,Storm,1048.0,3.9,21.1,4.0,31,Cyclone impact
+2020-05-13,Delhi,23,85.0,14.0,Storm,967.0,,7.1,7.0,358,Cyclone impact
+2020-05-14,Mumbai,22C,76.0,,Cloudy,1008.0,4.1,101.7,2.0,223,Heatwave warning
+15-05-2020,Mumbai,37,58.0,28.0,Rainy,966.0,,,2.0,180,Light showers
+16/05/2020,Bangalore,44,72.0,7.0,Rainy,,4.9,77.5,10.0,332,Clear morning
+17/05/2020,Kolkata,12,61.0,4.0,Storm,963.0,8.4,92.4,3.0,63,Light showers
+2020/05/18,Bangalore,13,77.0,28.0,Storm,980.0,2.7,198.3,0.0,307,Data error
+19-05-2020,Hyderabad,26,58.0,14.0,Snow,973.0,7.9,194.1,8.0,329,Data error
+2020/05/20,Bangalore,24,33.0,3.0,Haze,1048.0,4.4,188.5,7.0,135,Cyclone impact
+21/05/2020,Hyderabad,33,24.0,11.0,Snow,1009.0,6.2,156.8,7.0,286,Data error
+2020/05/22,Mumbai,29,54.0,12.0,Snow,994.0,6.5,71.0,9.0,213,Light showers
+2020-05-23,Hyderabad,11,94.0,1.0,Rainy,1047.0,4.0,82.4,5.0,203,Cyclone impact
+2020/05/24,Mumbai,16C,37.0,26.0,Rainy,952.0,5.4,109.9,6.0,178,Data error
+2020/05/25,Kolkata,24,145.0,18.0,Snow,986.0,4.4,166.1,5.0,161,Heatwave warning
+2020-05-26,Kolkata,-10,28.0,18.0,Rainy,992.0,1.2,13.7,8.0,44,Clear morning
+2020-05-27,Delhi,24,93.0,3.0,Cloudy,989.0,4.7,,2.0,193,Clear morning
+28/05/2020,Mumbai,26,127.0,3.0,Storm,1039.0,1.4,,2.0,295,Heatwave warning
+2020-05-29,Mumbai,36,36.0,25.0,Snow,1004.0,4.3,,2.0,66,Light showers
+2020/05/30,Chennai,3,26.0,10.0,Storm,1036.0,6.1,84.9,9.0,231,
+2020-05-31,Delhi,,65.0,26.0,Haze,988.0,6.0,16.5,2.0,312,Clear morning
+01-06-2020,Bangalore,-10,32.0,4.0,Rainy,964.0,6.8,102.9,8.0,172,Clear morning
+02/06/2020,Kolkata,-6,59.0,19.0,Snow,,1.4,179.8,11.0,28,Heatwave warning
+2020/06/03,Chennai,,111.0,10.0,Storm,953.0,,156.5,3.0,379,Clear morning
+2020/06/04,Bangalore,44,28.0,29.0,Snow,1042.0,6.7,45.6,,273,Heatwave warning
+05/06/2020,Delhi,3,69.0,9.0,Snow,1035.0,3.5,195.2,6.0,291,Clear morning
+2020/06/06,Kolkata,28,46.0,7.0,Storm,974.0,,133.5,8.0,122,Light showers
+2020/06/07,Chennai,16,85.0,5.0,Cloudy,962.0,4.3,2.1,10.0,336,Heatwave warning
+2020/06/08,Delhi,-2C,24.0,5.0,Rainy,1031.0,8.7,51.1,11.0,39,Data error
+2020-06-09,Bangalore,4,48.0,7.0,Cloudy,982.0,0.6,,6.0,144,Data error
+10/06/2020,Hyderabad,4,56.0,22.0,Storm,965.0,6.1,52.1,8.0,76,Cyclone impact
+2020-06-11,Delhi,15,57.0,14.0,Haze,991.0,6.2,13.9,11.0,74,
+2020-06-12,Chennai,,27.0,25.0,Rainy,1015.0,4.3,192.0,2.0,301,Data error
+2020-06-13,Hyderabad,2,84.0,13.0,Haze,1004.0,2.8,95.7,3.0,34,Clear morning
+2020/06/14,Delhi,40,36.0,10.0,Cloudy,1048.0,2.7,179.2,,46,Light showers
+15-06-2020,Hyderabad,21C,90.0,11.0,Storm,991.0,8.9,64.4,7.0,10,Heatwave warning
+2020-06-16,Hyderabad,28,64.0,25.0,Snow,983.0,4.7,25.0,,46,Light showers
+2020/06/17,Chennai,38,23.0,12.0,Storm,979.0,,94.9,5.0,150,Cyclone impact
+2020-06-18,Hyderabad,41,,7.0,Rainy,962.0,3.6,22.8,4.0,241,Clear morning
+19/06/2020,Hyderabad,21,139.0,29.0,Haze,962.0,4.8,,3.0,145,
+2020/06/20,Bangalore,,100.0,17.0,Storm,967.0,6.9,97.2,7.0,398,
+21/06/2020,Chennai,19,38.0,24.0,Haze,981.0,1.9,,0.0,197,Light showers
+2020-06-22,Chennai,26,80.0,0.0,Snow,1045.0,4.8,184.1,8.0,137,
+2020-06-23,Delhi,12,73.0,14.0,Storm,1048.0,6.1,104.2,0.0,210,Clear morning
+2020/06/24,Kolkata,,108.0,7.0,Haze,988.0,9.5,,7.0,136,Clear morning
+2020/06/25,Chennai,34,93.0,27.0,Cloudy,995.0,2.9,123.3,3.0,266,Light showers
+26/06/2020,Delhi,4,38.0,,Haze,978.0,3.9,31.3,8.0,173,Clear morning
+2020/06/27,Hyderabad,32,58.0,10.0,Sunny,1011.0,4.1,8.7,10.0,44,Light showers
+2020-06-28,Delhi,18,86.0,11.0,Storm,1042.0,,22.2,4.0,1203,Light showers
+2020-06-29,Delhi,25,64.0,11.0,Storm,1011.0,6.3,119.7,2.0,200,Cyclone impact
+2020/06/30,Bangalore,2,32.0,3.0,Sunny,,3.9,19.0,8.0,113,Heatwave warning
+01/07/2020,Bangalore,21,127.0,15.0,Snow,1006.0,5.6,75.2,10.0,32,Data error
+2020-07-02,Bangalore,-4,39.0,3.0,Rainy,965.0,7.9,110.0,8.0,274,Light showers
+2020/07/03,Kolkata,40,91.0,4.0,Sunny,1005.0,7.2,,3.0,299,Data error
+04/07/2020,Bangalore,11,80.0,,Snow,959.0,4.7,77.7,10.0,393,
+2020/07/05,Hyderabad,17,58.0,23.0,Storm,979.0,,32.7,,269,
+2020/07/06,Hyderabad,-9C,20.0,4.0,Rainy,974.0,8.7,54.8,3.0,367,Data error
+2020/07/07,Kolkata,31,72.0,7.0,Storm,1033.0,5.8,185.7,11.0,84,Clear morning
+2020/07/08,Bangalore,34,146.0,,Haze,954.0,5.6,135.2,7.0,364,Heatwave warning
+2020-07-09,Mumbai,42,81.0,9.0,Snow,1014.0,0.8,99.2,1.0,81,
+2020/07/10,Chennai,-5,82.0,16.0,Cloudy,1043.0,9.9,2.5,8.0,268,Heatwave warning
+2020-07-11,Chennai,17,44.0,27.0,Haze,998.0,1.7,198.5,5.0,197,Data error
+2020/07/12,Bangalore,17,75.0,25.0,Haze,952.0,2.7,134.3,8.0,182,Light showers
+13/07/2020,Hyderabad,33,52.0,8.0,Cloudy,994.0,1.0,63.4,7.0,299,Light showers
+14/07/2020,Bangalore,33,57.0,21.0,Haze,,6.6,175.9,6.0,54,Cyclone impact
+15-07-2020,Chennai,9,25.0,18.0,Sunny,963.0,2.6,51.7,,70,Clear morning
+16/07/2020,Mumbai,19,77.0,28.0,Storm,979.0,,108.8,0.0,92,Data error
+17/07/2020,Hyderabad,0,63.0,,Haze,1017.0,2.2,127.2,11.0,132,Cyclone impact
+18/07/2020,Mumbai,44,64.0,13.0,Cloudy,967.0,1.3,44.2,2.0,367,Data error
+19/07/2020,Hyderabad,17C,51.0,7.0,Cloudy,1011.0,1.5,195.7,10.0,25,Heatwave warning
+20-07-2020,Bangalore,14,64.0,8.0,Haze,986.0,6.1,,1.0,1075,Light showers
+2020-07-21,Chennai,28,80.0,21.0,Snow,974.0,7.0,,,154,
+2020/07/22,Delhi,22,66.0,10.0,Cloudy,997.0,4.3,149.6,4.0,384,
+2020-07-23,Chennai,-10,40.0,22.0,Snow,1014.0,5.1,,4.0,171,Heatwave warning
+24/07/2020,Delhi,16,149.0,,Sunny,1002.0,7.0,111.6,4.0,243,Heatwave warning
+25-07-2020,Mumbai,41,94.0,0.0,Storm,1028.0,0.7,36.1,3.0,389,Light showers
+26-07-2020,Chennai,2,55.0,13.0,Haze,1022.0,,10.8,4.0,153,Clear morning
+27/07/2020,Kolkata,,38.0,4.0,Haze,964.0,,,2.0,367,Cyclone impact
+28/07/2020,Kolkata,-8,39.0,20.0,Haze,998.0,3.6,64.0,11.0,197,Data error
+2020-07-29,Mumbai,28,76.0,25.0,Sunny,,9.7,150.6,0.0,331,Heatwave warning
+2020/07/30,Bangalore,-5,37.0,13.0,Haze,,6.0,53.9,4.0,22,
+2020-07-31,Bangalore,-3,66.0,3.0,Rainy,1037.0,2.9,107.9,8.0,193,Clear morning
+01/08/2020,Delhi,16,68.0,21.0,Storm,1017.0,5.5,145.6,8.0,120,Clear morning
+2020/08/02,Chennai,-2,33.0,22.0,Storm,961.0,,21.6,3.0,299,Clear morning
+03/08/2020,Bangalore,26,34.0,24.0,Cloudy,1008.0,3.8,137.1,2.0,304,Data error
+2020/08/04,Kolkata,22,50.0,0.0,Haze,986.0,5.6,,0.0,224,Clear morning
+2020-08-05,Hyderabad,40,,21.0,Rainy,1010.0,1.7,18.4,1.0,129,Cyclone impact
+06/08/2020,Delhi,31,123.0,22.0,Sunny,992.0,1.8,193.0,,391,Heatwave warning
+2020/08/07,Mumbai,33,22.0,18.0,Haze,1019.0,1.9,97.7,7.0,64,
+2020-08-08,Bangalore,13,35.0,7.0,Rainy,988.0,9.4,30.1,0.0,36,Clear morning
+09/08/2020,Kolkata,4,76.0,14.0,Rainy,1005.0,7.5,68.5,7.0,127,Heatwave warning
+10/08/2020,Chennai,43,94.0,20.0,Haze,1012.0,2.0,82.7,6.0,230,Cyclone impact
+2020/08/11,Kolkata,21,31.0,14.0,Haze,995.0,2.3,151.6,7.0,240,Data error
+12/08/2020,Delhi,21,93.0,8.0,Rainy,1037.0,7.4,148.7,11.0,1062,Data error
+13/08/2020,Delhi,13,35.0,20.0,Storm,960.0,2.0,122.4,5.0,304,Cyclone impact
+14/08/2020,Kolkata,30,91.0,8.0,Rainy,1011.0,2.7,,11.0,330,Data error
+2020-08-15,Chennai,41,95.0,9.0,Cloudy,1026.0,9.7,,8.0,242,Data error
+16/08/2020,Mumbai,38,43.0,19.0,Sunny,1047.0,2.9,21.2,2.0,167,Light showers
+2020/08/17,Hyderabad,38,47.0,24.0,Cloudy,974.0,6.8,30.3,9.0,278,Data error
+18-08-2020,Hyderabad,41,77.0,20.0,Snow,1020.0,9.8,18.8,3.0,30,Heatwave warning
+2020/08/19,Chennai,1,55.0,25.0,Sunny,1001.0,4.1,115.4,5.0,62,Data error
+20/08/2020,Kolkata,28,77.0,8.0,Haze,953.0,0.7,175.4,7.0,284,Data error
+2020/08/21,Hyderabad,-9,77.0,2.0,Snow,1008.0,2.8,86.8,4.0,322,
+22-08-2020,Bangalore,-8,79.0,19.0,Sunny,1021.0,8.4,32.2,2.0,290,Heatwave warning
+2020/08/23,Chennai,38,69.0,,Snow,969.0,8.7,111.6,5.0,223,
+2020-08-24,Hyderabad,26,47.0,,Storm,1042.0,7.8,162.4,3.0,40,Cyclone impact
+2020/08/25,Hyderabad,38,60.0,24.0,Haze,1012.0,1.6,148.3,,346,Cyclone impact
+26-08-2020,Chennai,6C,,25.0,Sunny,1003.0,8.1,176.3,8.0,192,Light showers
+2020/08/27,Bangalore,38,46.0,10.0,Snow,1023.0,9.2,55.6,2.0,32,Clear morning
+28-08-2020,Kolkata,-9C,82.0,5.0,Storm,1047.0,,38.8,3.0,41,Clear morning
+29-08-2020,Chennai,-9C,36.0,1.0,Sunny,1006.0,6.2,176.0,6.0,83,Data error
+2020-08-30,Bangalore,17,92.0,6.0,Snow,1039.0,9.4,,6.0,19,Clear morning
+2020-08-31,Mumbai,43,52.0,17.0,Cloudy,990.0,8.4,131.5,11.0,63,Heatwave warning
+2020-09-01,Bangalore,12,96.0,26.0,Sunny,952.0,6.8,62.2,,61,Heatwave warning
+02/09/2020,Kolkata,26,48.0,1.0,Sunny,955.0,6.0,148.5,11.0,157,
+03/09/2020,Kolkata,21,32.0,26.0,Snow,954.0,3.8,163.0,3.0,169,Clear morning
+04-09-2020,Kolkata,22,65.0,16.0,Storm,954.0,,123.0,5.0,379,Light showers
+2020-09-05,Bangalore,-10,54.0,,Cloudy,1003.0,,137.6,11.0,23,Data error
+06/09/2020,Mumbai,8,25.0,,Cloudy,996.0,2.0,75.1,,187,Cyclone impact
+2020-09-07,Bangalore,-9,88.0,10.0,Snow,1036.0,6.2,107.7,2.0,375,Light showers
+08/09/2020,Kolkata,,66.0,26.0,Snow,998.0,3.5,104.8,5.0,62,Light showers
+2020-09-09,Hyderabad,33,44.0,11.0,Rainy,958.0,,169.6,11.0,344,Light showers
+10/09/2020,Hyderabad,15,,26.0,Sunny,1048.0,8.7,168.0,1.0,31,Data error
+2020/09/11,Delhi,21,29.0,,Rainy,969.0,9.9,166.5,7.0,39,Heatwave warning
+2020-09-12,Kolkata,-5,125.0,18.0,Sunny,1010.0,7.6,2.2,1.0,200,Data error
+2020-09-13,Chennai,21,99.0,,Cloudy,984.0,1.4,149.9,10.0,269,Clear morning
+14-09-2020,Mumbai,44,24.0,,Haze,999.0,3.2,151.7,6.0,214,Heatwave warning
+15/09/2020,Bangalore,-7,52.0,21.0,Cloudy,1031.0,1.5,135.7,8.0,68,Data error
+2020/09/16,Mumbai,44C,84.0,23.0,Snow,1011.0,6.7,151.3,0.0,273,Data error
+2020-09-17,Bangalore,0,37.0,24.0,Snow,966.0,7.8,168.4,7.0,21,Light showers
+18-09-2020,Mumbai,6,68.0,6.0,Haze,1037.0,9.3,94.1,6.0,128,Heatwave warning
+19-09-2020,Mumbai,27C,30.0,19.0,Snow,,4.7,100.4,5.0,299,Cyclone impact
+2020-09-20,Delhi,13,45.0,5.0,Sunny,952.0,9.1,24.9,5.0,1347,Light showers
+2020/09/21,Kolkata,-6,82.0,20.0,Cloudy,981.0,8.8,77.1,5.0,257,
+22/09/2020,Kolkata,41,78.0,23.0,Sunny,,3.5,128.7,8.0,363,Cyclone impact
+2020/09/23,Mumbai,,46.0,,Rainy,1048.0,8.8,156.1,1.0,136,Data error
+24/09/2020,Delhi,-5,68.0,0.0,Storm,962.0,4.1,,0.0,84,Cyclone impact
+2020/09/25,Kolkata,,96.0,16.0,Sunny,1038.0,3.3,43.4,11.0,370,Data error
+2020-09-26,Chennai,0,52.0,28.0,Cloudy,1022.0,6.7,27.6,5.0,213,Light showers
+27-09-2020,Delhi,37,20.0,10.0,Storm,1017.0,3.6,,9.0,58,
+28-09-2020,Hyderabad,5,40.0,21.0,Rainy,963.0,6.5,132.6,10.0,88,Clear morning
+2020-09-29,Chennai,22,74.0,25.0,Storm,1047.0,6.3,0.4,7.0,250,Data error
+2020/09/30,Chennai,-2,75.0,27.0,Rainy,,5.9,35.7,2.0,358,Light showers
+01-10-2020,Bangalore,-5,88.0,17.0,Rainy,960.0,4.1,5.8,11.0,163,Light showers
+02/10/2020,Bangalore,5,24.0,20.0,Cloudy,1005.0,5.7,,9.0,283,Cyclone impact
+03/10/2020,Chennai,18,22.0,16.0,Cloudy,1016.0,6.2,33.4,0.0,105,Data error
+04/10/2020,Kolkata,-8,122.0,6.0,Sunny,,5.7,36.3,8.0,223,Clear morning
+05/10/2020,Mumbai,9C,42.0,16.0,Sunny,1041.0,4.7,77.5,0.0,303,
+2020/10/06,Hyderabad,25,72.0,19.0,Haze,978.0,,80.5,2.0,218,Light showers
+2020/10/07,Mumbai,8,56.0,8.0,Sunny,958.0,,174.9,7.0,352,Heatwave warning
+08/10/2020,Kolkata,15,93.0,16.0,Snow,1016.0,0.6,102.0,2.0,97,Heatwave warning
+09-10-2020,Hyderabad,-8C,143.0,19.0,Snow,974.0,6.1,144.7,3.0,315,
+10/10/2020,Chennai,8,36.0,21.0,Cloudy,1047.0,,20.8,7.0,273,Cyclone impact
+11-10-2020,Bangalore,9,147.0,,Sunny,1025.0,2.1,45.1,0.0,399,Heatwave warning
+12/10/2020,Bangalore,21,92.0,21.0,Sunny,991.0,6.6,,5.0,334,Clear morning
+13/10/2020,Mumbai,-4,20.0,27.0,Sunny,958.0,7.7,,,386,Cyclone impact
+14/10/2020,Delhi,41,70.0,28.0,Cloudy,1028.0,5.3,140.6,0.0,329,Cyclone impact
+15/10/2020,Mumbai,30,64.0,7.0,Cloudy,989.0,5.7,10.6,0.0,166,Clear morning
+16/10/2020,Kolkata,22,96.0,16.0,Rainy,974.0,9.5,97.3,7.0,165,Cyclone impact
+17-10-2020,Delhi,29,23.0,6.0,Rainy,954.0,8.5,119.9,,148,Heatwave warning
+2020/10/18,Bangalore,28,81.0,0.0,Snow,960.0,9.2,120.4,10.0,130,Heatwave warning
+19/10/2020,Kolkata,7,134.0,,Haze,1008.0,8.2,4.6,3.0,74,Heatwave warning
+2020/10/20,Mumbai,29,51.0,12.0,Haze,1047.0,1.5,64.4,11.0,116,Clear morning
+2020-10-21,Bangalore,-10C,53.0,29.0,Cloudy,1037.0,1.9,127.3,0.0,156,Light showers
+22/10/2020,Bangalore,0,91.0,22.0,Storm,1028.0,5.5,29.8,9.0,146,Light showers
+23-10-2020,Delhi,17,58.0,18.0,Sunny,987.0,2.8,,6.0,171,
+2020/10/24,Chennai,14,45.0,26.0,Snow,1021.0,5.0,139.1,4.0,109,Heatwave warning
+25/10/2020,Kolkata,39,103.0,23.0,Cloudy,954.0,4.2,149.2,4.0,347,Light showers
+26-10-2020,Hyderabad,12C,73.0,18.0,Rainy,997.0,,196.4,0.0,316,Clear morning
+27-10-2020,Delhi,20,72.0,29.0,Sunny,,5.7,42.0,9.0,150,Heatwave warning
+2020/10/28,Mumbai,19,119.0,29.0,Haze,1039.0,,165.0,10.0,92,Light showers
+2020/10/29,Kolkata,31,31.0,28.0,Rainy,967.0,7.6,104.1,5.0,186,
+30-10-2020,Delhi,24,84.0,16.0,Snow,1019.0,7.3,74.7,8.0,207,Light showers
+31/10/2020,Kolkata,-4,73.0,,Cloudy,986.0,5.5,24.5,8.0,121,Light showers
+2020/11/01,Kolkata,5,74.0,12.0,Cloudy,1009.0,8.3,147.1,7.0,65,
+02/11/2020,Hyderabad,15,76.0,28.0,Rainy,997.0,,,4.0,188,Heatwave warning
+03-11-2020,Delhi,37,36.0,,Snow,1026.0,,47.2,0.0,195,Data error
+2020-11-04,Chennai,41,66.0,29.0,Cloudy,977.0,4.6,74.3,8.0,227,Clear morning
+2020-11-05,Kolkata,38,42.0,15.0,Sunny,1018.0,9.0,12.5,0.0,325,Heatwave warning
+2020/11/06,Delhi,-9,98.0,7.0,Haze,1026.0,1.2,160.3,7.0,226,Clear morning
+2020-11-07,Kolkata,,33.0,18.0,Storm,1030.0,9.6,153.3,4.0,129,Cyclone impact
+2020/11/08,Mumbai,37,85.0,17.0,Rainy,989.0,6.7,146.7,2.0,184,Heatwave warning
+2020/11/09,Kolkata,1,94.0,0.0,Haze,994.0,4.1,59.9,10.0,32,Clear morning
+2020-11-10,Kolkata,,70.0,13.0,Storm,1045.0,2.4,34.7,6.0,222,Light showers
+11/11/2020,Mumbai,26,57.0,18.0,Haze,1011.0,5.1,127.5,6.0,244,
+12-11-2020,Hyderabad,21,83.0,14.0,Storm,1042.0,2.3,99.2,8.0,22,Light showers
+13/11/2020,Bangalore,44,107.0,17.0,Snow,1007.0,2.1,35.7,6.0,110,Cyclone impact
+14-11-2020,Mumbai,-2,69.0,1.0,Storm,1016.0,6.4,137.2,10.0,33,Data error
+2020-11-15,Chennai,30,,21.0,Sunny,1005.0,5.5,198.2,2.0,373,Clear morning
+2020-11-16,Kolkata,24,98.0,27.0,Cloudy,989.0,6.9,149.4,10.0,1020,Cyclone impact
+17-11-2020,Bangalore,8,120.0,16.0,Snow,1047.0,9.3,148.0,0.0,1282,Clear morning
+18-11-2020,Kolkata,37C,82.0,,Cloudy,989.0,5.6,190.1,7.0,290,Clear morning
+19-11-2020,Kolkata,5C,71.0,17.0,Storm,1040.0,6.0,40.6,11.0,103,Data error
+2020-11-20,Mumbai,-8,57.0,29.0,Rainy,1026.0,1.4,113.1,2.0,210,Clear morning
+21-11-2020,Kolkata,9,98.0,5.0,Snow,982.0,7.3,195.9,11.0,30,Data error
+22-11-2020,Kolkata,13C,49.0,18.0,Sunny,955.0,4.3,33.1,7.0,349,Cyclone impact
+2020-11-23,Kolkata,43,70.0,3.0,Cloudy,1037.0,9.8,,7.0,220,Heatwave warning
+2020-11-24,Mumbai,22C,24.0,0.0,Sunny,968.0,,,4.0,149,Clear morning
+25/11/2020,Kolkata,13,48.0,7.0,Rainy,1029.0,8.3,140.1,11.0,302,Heatwave warning
+26/11/2020,Kolkata,41,23.0,28.0,Haze,989.0,5.5,117.2,0.0,307,Clear morning
+27/11/2020,Kolkata,0C,29.0,22.0,Storm,1041.0,1.7,117.3,9.0,110,Cyclone impact
+2020/11/28,Chennai,38,75.0,6.0,Storm,1046.0,8.7,139.5,6.0,1313,
+2020-11-29,Mumbai,-3,36.0,2.0,Cloudy,1008.0,8.1,,11.0,368,Data error
+30-11-2020,Delhi,25,93.0,9.0,Storm,1008.0,2.3,185.9,9.0,37,Cyclone impact
+2020/12/01,Delhi,27,36.0,,Sunny,997.0,3.3,,4.0,50,Light showers
+2020/12/02,Mumbai,,88.0,9.0,Snow,990.0,8.0,156.5,7.0,364,Cyclone impact
+2020/12/03,Kolkata,,53.0,18.0,Cloudy,962.0,2.3,11.2,8.0,312,Light showers
+2020-12-04,Delhi,24,25.0,13.0,Snow,994.0,9.2,170.5,10.0,1155,Heatwave warning
+2020-12-05,Mumbai,37,72.0,1.0,Rainy,1038.0,4.5,45.1,6.0,1265,Clear morning
+06/12/2020,Delhi,14,85.0,27.0,Haze,1002.0,1.3,,6.0,236,Heatwave warning
+07-12-2020,Bangalore,24,96.0,0.0,Sunny,991.0,8.2,75.4,0.0,245,Clear morning
+08-12-2020,Hyderabad,14C,62.0,22.0,Snow,1049.0,4.0,92.3,3.0,370,
+09-12-2020,Bangalore,18,94.0,22.0,Rainy,1012.0,5.5,96.2,1.0,389,Data error
+10/12/2020,Kolkata,7,42.0,27.0,Rainy,976.0,1.6,87.0,1.0,22,Cyclone impact
+11/12/2020,Kolkata,35,74.0,,Cloudy,987.0,0.5,,1.0,219,
+12/12/2020,Mumbai,7,99.0,17.0,Snow,1009.0,6.6,187.5,3.0,238,
+13-12-2020,Kolkata,-9,94.0,6.0,Storm,956.0,5.4,141.2,0.0,109,Clear morning
+2020/12/14,Bangalore,43C,35.0,28.0,Snow,954.0,6.1,126.2,3.0,40,
+15/12/2020,Delhi,24,27.0,7.0,Cloudy,994.0,8.0,10.0,1.0,395,Heatwave warning
+2020/12/16,Delhi,,23.0,0.0,Rainy,1007.0,6.6,180.8,4.0,25,Light showers
+17-12-2020,Kolkata,30,23.0,24.0,Haze,980.0,2.2,181.9,2.0,146,Clear morning
+18/12/2020,Mumbai,25,75.0,22.0,Rainy,972.0,3.9,156.0,11.0,338,Light showers
+2020-12-19,Mumbai,22,44.0,2.0,Rainy,991.0,9.1,1.4,7.0,175,Heatwave warning
+20-12-2020,Kolkata,-7,86.0,,Rainy,959.0,7.8,11.5,3.0,319,Heatwave warning
+21/12/2020,Bangalore,22,86.0,23.0,Snow,981.0,5.8,45.0,0.0,109,
+2020/12/22,Mumbai,3,46.0,22.0,Cloudy,,2.9,26.3,0.0,118,Heatwave warning
+2020-12-23,Mumbai,10,51.0,26.0,Snow,1002.0,3.4,79.8,11.0,352,Clear morning
+24/12/2020,Delhi,37,69.0,28.0,Cloudy,979.0,7.5,184.5,9.0,182,Data error
+2020-12-25,Bangalore,9,80.0,7.0,Cloudy,988.0,,94.4,2.0,246,Heatwave warning
+2020-12-26,Kolkata,-3,120.0,,Snow,980.0,8.6,2.7,8.0,171,Clear morning
+2020-12-27,Kolkata,-4,38.0,21.0,Rainy,1031.0,6.9,,6.0,225,
+2020-12-28,Chennai,-8,40.0,,Storm,1049.0,8.2,56.5,1.0,273,Data error
+2020-12-29,Hyderabad,6,24.0,24.0,Cloudy,951.0,7.8,8.9,,272,Light showers
+30-12-2020,Mumbai,22,61.0,14.0,Snow,1027.0,1.9,,8.0,1301,Data error
+31-12-2020,Chennai,37,130.0,4.0,Cloudy,1026.0,4.5,7.3,9.0,283,Data error
+01/01/2021,Kolkata,1C,41.0,2.0,Haze,1042.0,2.0,55.1,1.0,12,
+02/01/2021,Kolkata,40,40.0,18.0,Cloudy,961.0,2.7,55.1,2.0,1037,Heatwave warning
+2021-01-03,Bangalore,11,89.0,,Cloudy,988.0,8.8,157.4,10.0,335,Cyclone impact
+2021/01/04,Delhi,44,20.0,0.0,Haze,1015.0,5.0,195.0,,158,Clear morning
+2021/01/05,Hyderabad,11,24.0,27.0,Snow,1045.0,,74.2,9.0,37,
+06-01-2021,Hyderabad,35,,14.0,Haze,962.0,5.6,85.8,1.0,319,Heatwave warning
+07-01-2021,Hyderabad,19,115.0,7.0,Sunny,995.0,2.2,169.0,2.0,74,
+2021-01-08,Chennai,27,103.0,1.0,Sunny,976.0,3.5,53.6,5.0,365,Data error
+2021/01/09,Bangalore,27,68.0,2.0,Storm,966.0,2.7,31.3,8.0,1030,Data error
+2021-01-10,Chennai,34,97.0,23.0,Haze,1044.0,,170.6,8.0,261,Light showers
+2021/01/11,Delhi,40,64.0,13.0,Haze,,2.5,9.3,6.0,1244,
+2021-01-12,Hyderabad,43,46.0,23.0,Rainy,1047.0,6.6,123.9,11.0,236,Data error
+2021-01-13,Hyderabad,-3,92.0,13.0,Haze,1009.0,2.9,112.4,2.0,22,Heatwave warning
+14-01-2021,Bangalore,16C,45.0,10.0,Cloudy,1013.0,6.5,69.2,3.0,322,Light showers
+15-01-2021,Bangalore,16,66.0,15.0,Haze,1037.0,1.1,63.0,5.0,58,Clear morning
+2021-01-16,Mumbai,23,75.0,3.0,Snow,984.0,1.8,154.4,10.0,127,Light showers
+17-01-2021,Kolkata,10,82.0,19.0,Cloudy,1019.0,,17.3,4.0,63,Cyclone impact
+2021-01-18,Hyderabad,19,67.0,4.0,Sunny,1032.0,3.1,,1.0,147,Heatwave warning
+19-01-2021,Bangalore,22,80.0,21.0,Rainy,979.0,6.2,47.4,5.0,62,Clear morning
+2021/01/20,Chennai,17,45.0,20.0,Cloudy,1020.0,6.9,146.5,2.0,53,Data error
+2021/01/21,Kolkata,36,55.0,13.0,Storm,1023.0,4.7,,7.0,312,Clear morning
+22-01-2021,Mumbai,22,20.0,22.0,Haze,1045.0,4.7,109.7,1.0,62,Light showers
+2021-01-23,Chennai,-6,27.0,15.0,Sunny,1047.0,7.4,25.6,0.0,83,
+24/01/2021,Bangalore,37,,17.0,Rainy,1012.0,0.7,176.4,8.0,55,Clear morning
+2021/01/25,Kolkata,8,98.0,6.0,Rainy,977.0,3.7,78.7,11.0,22,Light showers
+26/01/2021,Bangalore,-7,66.0,9.0,Storm,1009.0,8.3,,2.0,174,Data error
+2021/01/27,Bangalore,24,75.0,6.0,Rainy,1028.0,6.2,165.6,10.0,111,Heatwave warning
+2021/01/28,Kolkata,38,33.0,0.0,Cloudy,1043.0,3.7,157.5,0.0,289,Clear morning
+29/01/2021,Chennai,6,47.0,22.0,Storm,986.0,9.1,124.9,6.0,267,Heatwave warning
+2021-01-30,Bangalore,33,97.0,20.0,Snow,1042.0,7.8,,9.0,346,Data error
+31-01-2021,Hyderabad,17,21.0,18.0,Storm,971.0,3.0,98.9,4.0,365,Data error
+01/02/2021,Delhi,19,45.0,,Snow,1017.0,6.6,,4.0,147,Clear morning
+02/02/2021,Kolkata,18,33.0,15.0,Sunny,969.0,6.2,195.9,0.0,172,Clear morning
+2021/02/03,Delhi,35,78.0,28.0,Snow,1045.0,4.3,,8.0,396,Light showers
+04/02/2021,Hyderabad,,75.0,18.0,Cloudy,1049.0,,29.0,,120,Clear morning
+2021-02-05,Kolkata,-5,26.0,3.0,Cloudy,1017.0,4.0,145.0,6.0,111,Data error
+06/02/2021,Chennai,24C,,,Rainy,1040.0,3.8,,7.0,26,Data error
+2021-02-07,Chennai,30,42.0,,Storm,1013.0,6.4,38.2,8.0,277,
+2021/02/08,Bangalore,26,37.0,,Haze,966.0,4.7,67.7,5.0,191,Clear morning
+2021/02/09,Mumbai,13C,,28.0,Storm,961.0,8.4,61.7,11.0,381,Heatwave warning
+10/02/2021,Mumbai,18,34.0,,Cloudy,971.0,6.9,189.4,4.0,33,Clear morning
+11/02/2021,Kolkata,38,83.0,27.0,Rainy,966.0,,193.5,5.0,38,Clear morning
+12/02/2021,Bangalore,35,47.0,17.0,Sunny,959.0,1.2,36.6,10.0,180,Cyclone impact
+13-02-2021,Kolkata,42,93.0,1.0,Haze,1014.0,6.6,4.4,1.0,237,Heatwave warning
+2021/02/14,Hyderabad,20,58.0,0.0,Haze,971.0,3.1,,3.0,387,Heatwave warning
+2021-02-15,Hyderabad,24,76.0,14.0,Sunny,1039.0,6.1,144.0,2.0,197,Heatwave warning
+16-02-2021,Hyderabad,22,36.0,4.0,Snow,1031.0,7.0,,6.0,1355,Cyclone impact
+2021/02/17,Hyderabad,41,63.0,19.0,Cloudy,999.0,2.7,83.6,8.0,239,
+2021-02-18,Chennai,10,44.0,10.0,Cloudy,963.0,4.8,17.8,,330,Heatwave warning
+2021/02/19,Delhi,21,36.0,9.0,Cloudy,1013.0,2.3,136.8,4.0,349,Clear morning
+20-02-2021,Mumbai,12,32.0,,Snow,996.0,1.0,109.0,5.0,128,Heatwave warning
+21/02/2021,Kolkata,,44.0,1.0,Haze,978.0,4.1,,9.0,165,Heatwave warning
+2021-02-22,Hyderabad,-8,87.0,,Sunny,1025.0,3.9,196.1,11.0,281,Clear morning
+23-02-2021,Delhi,7,29.0,2.0,Cloudy,985.0,10.0,45.5,11.0,184,
+24/02/2021,Hyderabad,14,86.0,22.0,Sunny,1048.0,4.7,80.8,1.0,113,Clear morning
+25/02/2021,Mumbai,31,37.0,22.0,Haze,1001.0,3.7,108.5,2.0,101,Cyclone impact
+2021/02/26,Bangalore,20,53.0,11.0,Haze,1025.0,,,2.0,195,Heatwave warning
+27/02/2021,Mumbai,43,77.0,19.0,Cloudy,956.0,6.0,158.3,11.0,292,Heatwave warning
+2021/02/28,Delhi,-8,59.0,4.0,Snow,978.0,1.3,109.8,11.0,190,Light showers
+01/03/2021,Delhi,29,,4.0,Rainy,960.0,9.6,122.6,8.0,179,Heatwave warning
+2021-03-02,Hyderabad,35,60.0,5.0,Cloudy,982.0,6.5,,6.0,196,
+03-03-2021,Bangalore,13,25.0,29.0,Storm,955.0,7.7,45.2,7.0,184,Light showers
+04-03-2021,Mumbai,39,71.0,8.0,Cloudy,1028.0,2.1,,,231,
+05/03/2021,Mumbai,21,45.0,1.0,Sunny,,4.4,169.4,10.0,1242,
+2021-03-06,Kolkata,36,83.0,20.0,Sunny,981.0,,85.7,9.0,171,
+2021/03/07,Mumbai,11,78.0,,Haze,1000.0,4.5,28.2,10.0,143,
+2021/03/08,Chennai,12,75.0,11.0,Rainy,1024.0,8.3,132.8,8.0,233,Data error
+09/03/2021,Chennai,-9,,2.0,Cloudy,1007.0,0.5,,5.0,162,Cyclone impact
+2021-03-10,Chennai,16,89.0,19.0,Storm,1036.0,3.4,43.2,3.0,42,Clear morning
+11/03/2021,Mumbai,31,52.0,25.0,Rainy,975.0,9.8,19.5,11.0,64,Heatwave warning
+12/03/2021,Kolkata,-9C,72.0,21.0,Cloudy,,5.0,172.4,0.0,16,Light showers
+2021/03/13,Hyderabad,15,,11.0,Haze,1047.0,,92.0,7.0,253,Heatwave warning
+14/03/2021,Kolkata,6,40.0,23.0,Rainy,,4.1,149.9,6.0,322,Light showers
+2021/03/15,Mumbai,29,139.0,16.0,Storm,995.0,1.6,,1.0,135,Cyclone impact
+16-03-2021,Hyderabad,22,89.0,9.0,Rainy,1047.0,9.8,,7.0,1021,Cyclone impact
+2021/03/17,Bangalore,-2,,29.0,Snow,978.0,0.7,58.1,11.0,25,Light showers
+18-03-2021,Chennai,32,94.0,23.0,Snow,953.0,7.5,157.4,4.0,217,
+19-03-2021,Hyderabad,43,81.0,26.0,Cloudy,1030.0,7.8,22.4,6.0,52,Clear morning
+20/03/2021,Hyderabad,37,81.0,13.0,Storm,1048.0,2.8,71.2,3.0,382,Clear morning
+21-03-2021,Chennai,28,43.0,22.0,Snow,962.0,6.9,195.6,4.0,144,Data error
+22/03/2021,Delhi,18,74.0,16.0,Storm,988.0,1.4,158.8,7.0,237,Cyclone impact
+2021/03/23,Delhi,31,28.0,17.0,Haze,964.0,2.9,99.5,0.0,120,Data error
+2021/03/24,Chennai,44,,,Rainy,978.0,8.0,68.0,0.0,316,Data error
+2021-03-25,Chennai,15,50.0,,Haze,978.0,8.7,174.4,,169,Clear morning
+2021/03/26,Mumbai,24,59.0,18.0,Rainy,1024.0,6.3,109.0,3.0,340,Data error
+27-03-2021,Delhi,39,55.0,16.0,Snow,981.0,5.3,,2.0,273,Heatwave warning
+28-03-2021,Hyderabad,14,93.0,13.0,Rainy,951.0,2.0,151.7,9.0,234,Data error
+2021/03/29,Kolkata,13,,8.0,Haze,996.0,1.1,150.8,11.0,226,Light showers
+30-03-2021,Chennai,2,85.0,7.0,Snow,1027.0,1.6,3.6,1.0,54,Heatwave warning
+2021-03-31,Chennai,-4,94.0,1.0,Snow,1033.0,2.7,25.3,11.0,223,Clear morning
+01/04/2021,Chennai,25,23.0,,Storm,,3.7,131.9,2.0,68,Clear morning
+02-04-2021,Bangalore,34C,98.0,12.0,Sunny,971.0,4.1,32.3,10.0,141,Data error
+03/04/2021,Kolkata,9,75.0,24.0,Sunny,1024.0,3.8,51.1,10.0,113,
+04/04/2021,Chennai,-10,70.0,6.0,Rainy,976.0,2.8,189.3,10.0,204,Clear morning
+2021-04-05,Bangalore,-3,81.0,8.0,Snow,1016.0,5.3,112.0,0.0,166,Clear morning
+2021/04/06,Delhi,35,76.0,21.0,Storm,,8.3,150.1,0.0,107,Heatwave warning
+07-04-2021,Delhi,5,85.0,21.0,Storm,1030.0,3.2,111.6,5.0,235,Data error
+2021-04-08,Hyderabad,3,98.0,,Snow,1005.0,,110.5,4.0,214,Light showers
+2021-04-09,Delhi,,94.0,10.0,Storm,1041.0,9.5,18.8,7.0,88,
+10/04/2021,Delhi,40C,27.0,13.0,Snow,1042.0,8.8,68.7,1.0,133,Heatwave warning
+11-04-2021,Bangalore,12,45.0,3.0,Haze,970.0,2.0,56.5,3.0,227,Cyclone impact
+12-04-2021,Chennai,,70.0,,Storm,996.0,8.0,78.1,7.0,13,Light showers
+13/04/2021,Bangalore,17,114.0,25.0,Snow,1029.0,6.0,159.7,11.0,99,Data error
+2021-04-14,Hyderabad,23,63.0,25.0,Rainy,1008.0,5.9,74.4,5.0,113,Cyclone impact
+15-04-2021,Mumbai,-9,24.0,28.0,Cloudy,1033.0,4.2,90.3,0.0,128,Heatwave warning
+2021-04-16,Bangalore,21,139.0,12.0,Snow,955.0,,79.5,3.0,142,Heatwave warning
+2021/04/17,Mumbai,,45.0,,Haze,968.0,5.3,18.7,0.0,321,Clear morning
+18/04/2021,Hyderabad,11,87.0,1.0,Sunny,1006.0,4.3,88.2,1.0,105,Heatwave warning
+2021/04/19,Mumbai,40,38.0,22.0,Cloudy,1018.0,5.6,39.1,4.0,340,Data error
+2021/04/20,Mumbai,14,39.0,4.0,Cloudy,,6.5,37.3,,152,Cyclone impact
+2021-04-21,Bangalore,11,31.0,10.0,Rainy,952.0,6.9,18.8,7.0,297,
+22/04/2021,Chennai,11,,5.0,Haze,950.0,5.6,71.3,7.0,37,
+2021-04-23,Hyderabad,38C,20.0,17.0,Cloudy,1007.0,7.4,151.5,10.0,287,Light showers
+24/04/2021,Mumbai,41,,20.0,Rainy,987.0,1.8,55.3,2.0,1242,Heatwave warning
+25-04-2021,Kolkata,31,83.0,9.0,Haze,964.0,2.5,62.5,10.0,26,Data error
+26/04/2021,Delhi,-5,57.0,3.0,Storm,,8.3,128.5,3.0,68,
+27/04/2021,Mumbai,4,56.0,8.0,Snow,983.0,3.6,39.2,9.0,99,
+2021-04-28,Kolkata,43,30.0,5.0,Rainy,1010.0,0.7,179.4,10.0,208,Data error
+2021/04/29,Mumbai,32,146.0,1.0,Rainy,984.0,2.0,104.0,5.0,371,Light showers
+30-04-2021,Mumbai,26,22.0,,Haze,1013.0,2.6,89.5,10.0,35,
+2021-05-01,Hyderabad,22,52.0,,Storm,974.0,9.6,111.6,10.0,34,
+02/05/2021,Mumbai,-3,,,Cloudy,973.0,5.9,33.2,9.0,310,
+2021-05-03,Delhi,42,69.0,16.0,Snow,961.0,9.4,,2.0,1348,
+2021-05-04,Mumbai,33,29.0,4.0,Storm,967.0,6.0,122.7,1.0,276,Clear morning
+05/05/2021,Hyderabad,33,24.0,24.0,Rainy,,5.1,72.6,5.0,190,
+06/05/2021,Kolkata,-6,42.0,5.0,Sunny,964.0,3.5,,10.0,369,Data error
+2021/05/07,Kolkata,28,29.0,25.0,Cloudy,1029.0,6.3,179.4,4.0,77,Light showers
+08-05-2021,Delhi,-7,63.0,11.0,Sunny,976.0,1.8,,9.0,360,Heatwave warning
+09-05-2021,Hyderabad,-5,21.0,,Snow,1021.0,9.0,33.8,4.0,330,Light showers
+2021-05-10,Chennai,34,,22.0,Storm,1009.0,8.4,,9.0,58,Clear morning
+11-05-2021,Delhi,21,109.0,20.0,Sunny,995.0,,101.4,,184,Clear morning
+12/05/2021,Mumbai,41,21.0,9.0,Cloudy,1038.0,3.5,119.6,4.0,61,
+2021/05/13,Mumbai,19C,84.0,,Rainy,,,6.7,9.0,111,Cyclone impact
+2021-05-14,Mumbai,36,82.0,21.0,Haze,966.0,9.6,72.7,11.0,1225,Light showers
